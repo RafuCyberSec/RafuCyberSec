@@ -1,13 +1,13 @@
 <div align="center">
 
-# Muhammad Rafay Ali `0xRafuSec`
+# Muhammad Rafay Ali `RafuCyberSec`
 
 **Cyber Security Engineer · SOC Analyst · SIEM Engineer · MITRE ATT&CK**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rafucybersec.vercel.app-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://rafucybersec.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammadrafayali)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-%23212C42.svg?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/0xRafuSec)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xRafuSec)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-%23212C42.svg?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/RafuCyberSec)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RafuCyberSec)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:muhammd.rafayali@outlook.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/rafucybersec)
 
@@ -110,11 +110,11 @@
 
 ## 📊 GitHub Stats
 
-![](https://rafu-stats-api.vercel.app/api?username=0xRafuSec&theme=chartreuse-dark&hide_border=true&show_icons=true)
-![](https://rafu-stats-api.vercel.app/api/top-langs/?username=0xRafuSec&theme=chartreuse-dark&hide_border=true&layout=compact)
+![](https://rafu-stats-api.vercel.app/api?username=RafuCyberSec&theme=chartreuse-dark&hide_border=true&show_icons=true)
+![](https://rafu-stats-api.vercel.app/api/top-langs/?username=RafuCyberSec&theme=chartreuse-dark&hide_border=true&layout=compact)
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=0xRafuSec&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=RafuCyberSec&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </div>

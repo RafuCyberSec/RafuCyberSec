@@ -116,12 +116,12 @@ More fixes are under review in projects including pytest, date-fns, shadcn-ui, r
 
 ## Training and mentoring
 
-Alongside the engineering work, I run hands-on training for students and graduates. I am a practitioner first, so every track is built around labs and real scenarios, not just slides.
+Alongside the engineering work, I run hands-on training for students and graduates. I am a practitioner first, so every session is built around labs and real scenarios, not just slides.
 
 - **Blue Team and SIEM Bootcamp:** breaking into cyber security, SOC fundamentals, log analysis, alert triage, and building detections in Wazuh
-- **Microsoft Azure Administration (AZ-104 track):** Azure identities, virtual networks, compute, storage, and day to day cloud administration in the portal and CLI
-- **Huawei Cloud:** solution architecture on Huawei Cloud, core cloud technology essentials, and applied artificial intelligence fundamentals
-- **Linux System Administration (RHCSA track):** command line fluency, users and permissions, services, storage, and troubleshooting on Red Hat family systems
+- **Microsoft Azure Administration:** Azure identities, virtual networks, compute, storage, and day to day cloud administration in the portal and CLI
+- **Cloud Solution Architecture and AI Essentials:** designing cloud solutions, core cloud technology concepts, and applied artificial intelligence fundamentals
+- **Linux System Administration:** command line fluency, users and permissions, services, storage, and troubleshooting on Linux systems
 - **DevOps Foundations:** version control, CI/CD pipelines, containers, and the workflow that takes code from a laptop to a running service
 
 ## Projects

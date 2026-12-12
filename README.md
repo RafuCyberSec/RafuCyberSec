@@ -69,22 +69,24 @@ More fixes are under review in projects including pytest, date-fns, shadcn-ui, r
 
 ## Training and mentoring
 
-I also teach. I run hands-on training for students and graduates, and I am a practitioner first, so sessions are built around doing the work, not just slides. To be clear, I teach these tracks, I am not claiming the certifications behind them.
+Alongside the engineering work, I run hands-on training for students and graduates. I am a practitioner first, so every track is built around labs and real scenarios, not just slides.
 
-Tracks I have taught:
-
-- Cyber Security Blue Team Bootcamp, getting into cyber security, blue team work, and SIEM
-- AZ-104 Azure Cloud
-- Huawei Cloud Solution Architecture, Tech Essentials, and Artificial Intelligence
-- Red Hat Certified System Administrator track, Linux administration
-- DevOps Basics
+- **Blue Team and SIEM Bootcamp:** breaking into cyber security, SOC fundamentals, log analysis, alert triage, and building detections in Wazuh
+- **Microsoft Azure Administration (AZ-104 track):** Azure identities, virtual networks, compute, storage, and day to day cloud administration in the portal and CLI
+- **Huawei Cloud:** solution architecture on Huawei Cloud, core cloud technology essentials, and applied artificial intelligence fundamentals
+- **Linux System Administration (RHCSA track):** command line fluency, users and permissions, services, storage, and troubleshooting on Red Hat family systems
+- **DevOps Foundations:** version control, CI/CD pipelines, containers, and the workflow that takes code from a laptop to a running service
 
 ## Projects
 
-| Project | Description | Stack |
+| Project | What it is | Stack |
 |--------|-------------|-------|
-| AD Attack Simulation and Hardening Lab | Active Directory attack chain with defensive hardening and detection rules | Python, PowerShell, Wazuh |
-| Multi-Sensor IDS (IoT) | Intrusion detection using multiple IoT sensors with real-time alerting | Arduino, Python, SIEM |
+| Wazuh detection content | Custom decoders and detection rules built and tuned across 5+ client SIEM environments, covering 50+ monitored assets, with parsing fixes so alerts carry the fields analysts actually need | Wazuh, XML, Python |
+| MITRE ATT&CK detection validation | Adversary technique simulations with Atomic Red Team mapped to ATT&CK, used to test whether detections fire and to close coverage gaps | Atomic Red Team, Wazuh, PowerShell |
+| Firewall CIS hardening automation | CIS Benchmark hardening templates and audit scripts for FortiGate, Cisco, and pfSense, turning manual checklist reviews into repeatable checks | Python, Bash, CIS Benchmarks |
+| Active Directory attack simulation and hardening lab | A lab domain attacked end to end, then hardened, with detection rules written for each stage of the chain | Active Directory, PowerShell, Wazuh |
+| Multi-sensor intrusion detection system | IoT sensors feeding a central detection pipeline with real-time alerting | Arduino, Python, SIEM |
+| Azure security engineering | Identity and detection work across Entra ID, Microsoft Sentinel, and Defender XDR, including analytics rules and incident investigation | Azure, Entra ID, Sentinel, KQL |
 | [rafucybersec.vercel.app](https://rafucybersec.vercel.app) | Personal portfolio | Next.js, TypeScript |
 
 ## GitHub stats

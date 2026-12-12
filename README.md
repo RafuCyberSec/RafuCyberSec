@@ -20,15 +20,34 @@ Islamabad, Pakistan
 
 ## About
 
-Cyber Security Engineer with 3+ years of experience, mostly in SIEM engineering and detection. I spend my time building and tuning detections, fixing log parsing so alerts actually mean something, and hardening systems against the techniques in MITRE ATT&CK.
+I am a Cyber Security Engineer with 3+ years of experience, and most of that time has been spent on the blue team side of the house: SIEM engineering, detection content, and the unglamorous work of making logs parse correctly so an alert actually means something when it fires.
 
-Right now I work with Azure, Entra ID, Microsoft Sentinel, and Defender XDR. Before that I ran Wazuh SIEM deployments across multiple client environments, and I still contribute to open source when I find bugs worth fixing.
+A big part of my career so far was running Wazuh SIEM across 5+ client environments, writing custom decoders and detection rules, and tuning them against real traffic from 50+ monitored assets. These days my work sits in Azure security, with Entra ID, Microsoft Sentinel, and Defender XDR, which is the same job in a different stack: know what normal looks like, catch what is not, and prove the detection works before an attacker tests it for you.
+
+I also build software. Python, PowerShell, and Bash for automation, TypeScript and React when I am building tools or sites. That side is where my open-source contributions come from. When I hit a bug in something I use, I would rather fix it properly, with tests, than work around it quietly.
+
+Outside of work I teach. I run hands-on training for students and graduates who want to get into cyber security, cloud, and Linux, because I learned this field by doing, and that is how I think it should be taught.
 
 ## Experience highlights
 
 - **SIEM engineering:** Managed Wazuh SIEM across 5+ client environments. Authored 15+ custom detection rules and decoders, tuned rules for 50+ monitored assets, and worked with QRadar alongside Wazuh.
 - **Detection and hardening:** Wrote Wazuh and Threat Hawk rules and parsers, validated detections against MITRE ATT&CK using Atomic Red Team, and built CIS hardening templates and audit scripts for FortiGate, Cisco, and pfSense firewalls.
 - **Current role:** Azure security engineering with Entra ID, Microsoft Sentinel, and Defender XDR.
+
+## Areas of focus
+
+- **Detection engineering and SIEM:** building, tuning, and validating detections in Wazuh, Microsoft Sentinel, QRadar, Splunk, and Elasticsearch. Decoders, parsers, correlation rules, and the field extraction that makes or breaks an investigation.
+- **Cloud security:** Azure and Entra ID identity security, Sentinel analytics, Defender XDR, and hardening cloud workloads so detections have less to catch in the first place.
+- **Hardening and compliance:** CIS Benchmarks applied to firewalls and systems, and audit work against ISO 27001, NCA-ECC, and SAMA CSF.
+- **MITRE ATT&CK detection validation:** simulating adversary techniques, including with Atomic Red Team, to check that detections fire and to find the gaps before someone else does.
+- **Security automation:** Python, PowerShell, and Bash for audit scripts, log handling, enrichment, and the repetitive parts of SOC work that should not be done by hand twice.
+
+## Currently exploring
+
+- **Detection as code:** treating detection content like software, with version control, tests, and review, instead of rules that live and die inside one console.
+- **Deeper Azure security engineering:** identity attack paths in Entra ID, Sentinel detection coverage, and how Defender XDR signals tie together during an incident.
+- **AI assisted SOC workflows:** where AI genuinely helps with triage and investigation, and where it just adds noise. I am interested in the honest version of this, not the demo version.
+- **Open-source security tooling:** contributing detection content and fixes back to the tools I use, starting with the projects already listed below.
 
 ## Security stack
 
@@ -149,6 +168,19 @@ Alongside the engineering work, I run hands-on training for students and graduat
 
 </div>
 
+## Open to collaboration
+
+I am always up for working with other blue teamers, detection engineers, and developers on:
+
+- Wazuh detection content, decoders, and rules that hold up in production
+- SIEM tuning and detection validation against MITRE ATT&CK
+- Open-source contributions, security tooling or otherwise
+- Training and mentoring for students and graduates getting into the field
+
+## Ask me about
+
+**Wazuh and SIEM engineering** · **Detection rules and decoders** · **Alert triage and tuning** · **Azure, Entra ID, and Sentinel** · **CIS hardening** · **Breaking into blue team work**
+
 ## Contact
 
 - Portfolio: [rafucybersec.vercel.app](https://rafucybersec.vercel.app)
@@ -156,4 +188,6 @@ Alongside the engineering work, I run hands-on training for students and graduat
 - Email: [muhammad.rafayali@outlook.com](mailto:muhammad.rafayali@outlook.com)
 - TryHackMe: [tryhackme.com/p/RafuCyberSec](https://tryhackme.com/p/RafuCyberSec)
 
-Open to collaborating on blue team tooling, detection content, and open-source security projects.
+---
+
+*"A detection that has never been tested is just a hope with a rule ID. Build it, break it in the lab, then trust it in production."*

@@ -135,6 +135,9 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [koajs/koa #2105](https://github.com/koajs/koa/pull/2105), X-Forwarded-Proto validated to http or https only
 - [SBoudrias/Inquirer.js #2522](https://github.com/SBoudrias/Inquirer.js/pull/2522), external editor rejects on temp file creation failure
 - [piqnt/planck.js #326](https://github.com/piqnt/planck.js/pull/326), EdgeShape prev and next vertices survive serialization
+- [unocss/unocss #5546](https://github.com/unocss/unocss/pull/5546), preset-wind4 bg-position and bg-size utilities cover more value forms
+- [postcss/autoprefixer #1593](https://github.com/postcss/autoprefixer/pull/1593), overscroll-behavior values that cannot map to -ms-scroll-chaining warn instead of emitting invalid CSS
+- [pypa/pipenv #6855](https://github.com/pypa/pipenv/pull/6855), URL credential redaction no longer leaks a literal suffix after an env var placeholder
 
 More fixes are under review in projects including pytest, date-fns, shadcn-ui, rollup, and ant-design.
 

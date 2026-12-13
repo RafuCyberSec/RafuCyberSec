@@ -61,7 +61,12 @@ Outside of work I teach. I run hands-on training for students and graduates who 
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-%23E20000.svg?style=for-the-badge&logo=mitre&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-Compliance work: ISO 27001, NCA-ECC, SAMA CSF, and CIS Benchmarks.
+**Compliance frameworks**
+
+![ISO 27001](https://img.shields.io/badge/ISO%2027001-0B3D66?style=for-the-badge)
+![NCA-ECC](https://img.shields.io/badge/NCA--ECC-146B3A?style=for-the-badge)
+![SAMA CSF](https://img.shields.io/badge/SAMA%20CSF-6B4E16?style=for-the-badge)
+![CIS Benchmarks](https://img.shields.io/badge/CIS%20Benchmarks-005A9C?style=for-the-badge)
 
 ## Development stack
 

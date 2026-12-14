@@ -123,6 +123,7 @@ Security is the day job, but I build software too. These are the tools I write c
 
 I started contributing to open source in December 2026. Fixes merged so far:
 
+- [morluto/rea #19333](https://github.com/morluto/rea/pull/19333), Hopper bridge caps unauthenticated frames at 4 KiB until the token is verified, frame contract preserved
 - [nestjs/nest #18888](https://github.com/nestjs/nest/pull/18888), ArrayBuffer response bodies sent as binary instead of a JSON dump
 - [websockets/ws #2372](https://github.com/websockets/ws/pull/2372), client rejects duplicate permessage-deflate negotiation responses
 - [browserslist #979](https://github.com/browserslist/browserslist/pull/979), invalid dates in since queries throw instead of silently rolling over
@@ -138,6 +139,8 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [unocss/unocss #5546](https://github.com/unocss/unocss/pull/5546), preset-wind4 bg-position and bg-size utilities cover more value forms
 - [postcss/autoprefixer #1593](https://github.com/postcss/autoprefixer/pull/1593), overscroll-behavior values that cannot map to -ms-scroll-chaining warn instead of emitting invalid CSS
 - [pypa/pipenv #6855](https://github.com/pypa/pipenv/pull/6855), URL credential redaction no longer leaks a literal suffix after an env var placeholder
+- [jimp-dev/jimp #1584](https://github.com/jimp-dev/jimp/pull/1584), circle antialiased edge scales existing alpha instead of forcing a visible ring
+- [adonisjs/core #5193](https://github.com/adonisjs/core/pull/5193), make:preload and make:provider exit 1 on invalid environments instead of 0
 
 More fixes are under review in projects including pytest, date-fns, shadcn-ui, rollup, and ant-design.
 

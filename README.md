@@ -141,8 +141,10 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [pypa/pipenv #6855](https://github.com/pypa/pipenv/pull/6855), URL credential redaction no longer leaks a literal suffix after an env var placeholder
 - [jimp-dev/jimp #1584](https://github.com/jimp-dev/jimp/pull/1584), circle antialiased edge scales existing alpha instead of forcing a visible ring
 - [adonisjs/core #5193](https://github.com/adonisjs/core/pull/5193), make:preload and make:provider exit 1 on invalid environments instead of 0
+- [reflex-dev/reflex #8264](https://github.com/reflex-dev/reflex/pull/8264), StringVar strip helpers match the Python whitespace set
+- [ianstormtaylor/slate #6403](https://github.com/ianstormtaylor/slate/pull/6403), move_node validates the destination before removing the node, so blocks and selection stay intact
 
-More fixes are under review in projects including pytest, date-fns, shadcn-ui, rollup, and ant-design.
+More fixes are under review in projects including date-fns, shadcn-ui, rollup, and ant-design.
 
 ## Training and mentoring
 

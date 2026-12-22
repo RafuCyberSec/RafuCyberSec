@@ -143,6 +143,8 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [adonisjs/core #5193](https://github.com/adonisjs/core/pull/5193), make:preload and make:provider exit 1 on invalid environments instead of 0
 - [reflex-dev/reflex #8264](https://github.com/reflex-dev/reflex/pull/8264), StringVar strip helpers match the Python whitespace set
 - [ianstormtaylor/slate #6403](https://github.com/ianstormtaylor/slate/pull/6403), move_node validates the destination before removing the node, so blocks and selection stay intact
+- [styled-components/styled-components #5903](https://github.com/styled-components/styled-components/pull/5903), hyphenated unitless properties stay unitless in object styles
+- [statelyai/xstate #6044](https://github.com/statelyai/xstate/pull/6044), store undoRedo treats a null transaction id as no transaction instead of collapsing all events into one undo step
 
 More fixes are under review in projects including date-fns, shadcn-ui, rollup, and ant-design.
 

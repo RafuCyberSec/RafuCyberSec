@@ -146,6 +146,7 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [styled-components/styled-components #5903](https://github.com/styled-components/styled-components/pull/5903), hyphenated unitless properties stay unitless in object styles
 - [statelyai/xstate #6044](https://github.com/statelyai/xstate/pull/6044), store undoRedo treats a null transaction id as no transaction instead of collapsing all events into one undo step
 - [frappe/charts #491](https://github.com/frappe/charts/pull/491), rgb color components are padded to two hex digits so colors render correctly
+- [docsifyjs/docsify #2882](https://github.com/docsifyjs/docsify/pull/2882), sidebar headings nest under the nearest shallower heading when levels are skipped
 
 More fixes are under review in projects including date-fns, shadcn-ui, rollup, and ant-design.
 

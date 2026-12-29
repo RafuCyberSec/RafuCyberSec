@@ -147,6 +147,7 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [statelyai/xstate #6044](https://github.com/statelyai/xstate/pull/6044), store undoRedo treats a null transaction id as no transaction instead of collapsing all events into one undo step
 - [frappe/charts #491](https://github.com/frappe/charts/pull/491), rgb color components are padded to two hex digits so colors render correctly
 - [docsifyjs/docsify #2882](https://github.com/docsifyjs/docsify/pull/2882), sidebar headings nest under the nearest shallower heading when levels are skipped
+- [cheeriojs/cheerio #5868](https://github.com/cheeriojs/cheerio/pull/5868), val(array) checks the matching checkbox and radio inputs
 
 More fixes are under review in projects including date-fns, shadcn-ui, rollup, and ant-design.
 

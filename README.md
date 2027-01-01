@@ -150,6 +150,7 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [cheeriojs/cheerio #5868](https://github.com/cheeriojs/cheerio/pull/5868), val(array) checks the matching checkbox and radio inputs
 - [nolimits4web/swiper #8297](https://github.com/nolimits4web/swiper/pull/8297), slides flush with an edge keep the fully-visible class
 - [feathersjs/feathers #3752](https://github.com/feathersjs/feathers/pull/3752), querySyntax additionalProperties now applies inside $or and $and
+- [gvergnaud/ts-pattern #406](https://github.com/gvergnaud/ts-pattern/pull/406), selections from rejected union branches and patterns no longer leak into the handler
 
 More fixes are under review in projects including date-fns, shadcn-ui, rollup, and ant-design.
 

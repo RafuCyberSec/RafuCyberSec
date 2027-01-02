@@ -151,6 +151,7 @@ I started contributing to open source in December 2026. Fixes merged so far:
 - [nolimits4web/swiper #8297](https://github.com/nolimits4web/swiper/pull/8297), slides flush with an edge keep the fully-visible class
 - [feathersjs/feathers #3752](https://github.com/feathersjs/feathers/pull/3752), querySyntax additionalProperties now applies inside $or and $and
 - [gvergnaud/ts-pattern #406](https://github.com/gvergnaud/ts-pattern/pull/406), selections from rejected union branches and patterns no longer leak into the handler
+- [mholt/PapaParse #1220](https://github.com/mholt/PapaParse/pull/1220), unparse with skipEmptyLines drops empty single-field rows when headers are used
 
 More fixes are under review in projects including date-fns, shadcn-ui, rollup, and ant-design.
 
